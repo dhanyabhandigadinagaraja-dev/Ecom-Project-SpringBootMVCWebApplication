@@ -51,14 +51,3 @@ project-root/
 
 <img width="1917" height="977" alt="ecom5" src="https://github.com/user-attachments/assets/1d753519-0e21-44be-b5c5-3da6c7837b15" />
 
-
-
-
-
-
-
-
-
-## Author
-
-[Your Name] | [LinkedIn link]

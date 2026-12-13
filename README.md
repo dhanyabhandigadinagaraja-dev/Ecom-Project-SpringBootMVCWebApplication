@@ -1,4 +1,4 @@
-# [Project Name]
+Ecommerce MVC Spring Boot Web Application 
 
 A full-stack web application built with **Spring Boot** (REST API backend) and **React.js** (front end). It supports CRUD operations on [products / students / employees].
 
